@@ -9,7 +9,9 @@ while True :
     print("2) Restar")
     print("3) Dividir")
     print("4) Multiplicar")
-    print("5) Salir ")
+    print("5) Potencia")
+    print("6) Radicación")
+    print("7) Salir ")
     print("-------------------------------")
 
     opción = input ("Elige una opción")
@@ -42,7 +44,20 @@ while True :
        num2 = int(num2)
        print("El resultado de la multiplicación es", num1 * num2)
 
-    elif opción == "4" :
+    elif opción == "5" :
+       num1 = input("Ingresa el primer número : ")
+       num1 = int(num1)
+       num2 = input("Ingresa el segumdo número : ")
+       num2 = int(num2)
+       print("El resultado de la potencia es " , num1 ** num2)
+
+    elif opción == "6" :
+       num1 = input("Ingresa el primer número : ")
+       num1 = int(num1)
+       num2 = input("Ingresa el segundo número : ")
+       num2 = int(num2)
+       print("El resultado de la radicación es " , num1 ** ( 1 / num2) )
+    elif opción == "7" :
        print("¡Gracias por usar la calculadora!")
        break
 
